@@ -4,12 +4,12 @@
 <g transform="translate(0,-48)">
 <g class="tile" style="animation-delay:0.00s">
 <text class="lab" x="32" y="92">Contributions</text>
-<text class="val" x="32" y="128" style="animation-delay:1.40s">1,178</text>
+<text class="val" x="32" y="128" style="animation-delay:1.40s">1,173</text>
 <text class="sub" x="32" y="148">last 12 months</text>
 </g>
 <g class="tile" style="animation-delay:0.08s">
 <text class="lab" x="222" y="92">Commits</text>
-<text class="val" x="222" y="128" style="animation-delay:2.90s">1,078</text>
+<text class="val" x="222" y="128" style="animation-delay:2.90s">1,074</text>
 <text class="sub" x="222" y="148">last 12 months</text>
 </g>
 <g class="tile" style="animation-delay:0.16s">
@@ -29,7 +29,7 @@
 </g>
 <g class="tile" style="animation-delay:0.40s">
 <text class="lab" x="412" y="192">Current streak</text>
-<text class="val" x="412" y="228" style="animation-delay:8.90s">4d</text>
+<text class="val" x="412" y="228" style="animation-delay:8.90s">0d</text>
 <text class="sub" x="412" y="248">longest 43d</text>
 </g>
 <text class="lab" x="660" y="92">Top languages</text>
@@ -37,11 +37,11 @@
 <clipPath id="bc"><rect x="660" y="104" width="408" height="12" rx="6"/></clipPath>
 <rect x="660" y="104" width="408" height="12" rx="6" fill="#161b22"/>
 <g clip-path="url(#bc)"><g class="bar">
-<rect x="660.0" y="104" width="117.6" height="12" fill="#b8ea2b"/>
-<rect x="777.1" y="104" width="99.3" height="12" fill="#4fae2c"/>
-<rect x="876.0" y="104" width="84.3" height="12" fill="#79c0ff"/>
-<rect x="959.7" y="104" width="48.2" height="12" fill="#9cc4b4"/>
-<rect x="1007.5" y="104" width="37.7" height="12" fill="#d6c89c"/>
+<rect x="660.0" y="104" width="117.5" height="12" fill="#b8ea2b"/>
+<rect x="777.0" y="104" width="99.4" height="12" fill="#4fae2c"/>
+<rect x="875.9" y="104" width="84.3" height="12" fill="#79c0ff"/>
+<rect x="959.6" y="104" width="48.2" height="12" fill="#9cc4b4"/>
+<rect x="1007.4" y="104" width="37.7" height="12" fill="#d6c89c"/>
 <rect x="1044.6" y="104" width="23.9" height="12" fill="#a598c2"/>
 </g>
 <g class="shine"><rect x="660" y="104" width="90" height="12" fill="url(#sh)"/></g></g>
